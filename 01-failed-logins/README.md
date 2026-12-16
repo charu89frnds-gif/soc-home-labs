@@ -37,5 +37,7 @@ No containment needed. In a real case, check the source and other targeted accou
 - That a space in the wrong place can make a command fail.
 
 ## Screenshots
+<img width="624" height="367" alt="03-no-success-4624 png" src="https://github.com/user-attachments/assets/0195076c-35b2-4c70-9126-f7dbc3f9e826" />
+<img width="469" height="305" alt="02-failed-logon-4625 png" src="https://github.com/user-attachments/assets/f88a7742-dd79-4715-b012-35d8b0673fd1" />
 
 
