@@ -23,7 +23,7 @@ Windows, Command Prompt, auditpol, runas, Event Viewer
 - Successful logins for this account: none found
 
 ## Analysis
-The failed logins were real and correctly recorded, but benign because this was my own authorised test.
+This lab was done on my own computer. Three failed attempts are a small simulation, not a real brute-force attack.
 
 ## Recommended Action
 No containment needed. In a real case, check the source and other targeted accounts, and escalate if attempts continue.
